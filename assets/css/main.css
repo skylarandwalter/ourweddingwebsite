@@ -1383,7 +1383,7 @@ input, select, textarea {
 			top: 0;
 			left: calc(50% - 1px);
 			width: 1px;
-			height: 100%;
+			height: calc(100% - 2.75rem);
 			background: #ffffff;
 		}
 
